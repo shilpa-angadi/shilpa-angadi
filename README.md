@@ -27,3 +27,4 @@ A RAG evaluation lab, an LLM cost/latency proxy, a forecasting explainer, and a 
 
 - GitHub: [@shilpa-angadi](https://github.com/shilpa-angadi)
 - Portfolio site: **[shilpa-angadi.github.io](https://shilpa-angadi.github.io)**
+- LinkedIn: [in/shilpa-a-443b3516b](https://www.linkedin.com/in/shilpa-a-443b3516b/)
