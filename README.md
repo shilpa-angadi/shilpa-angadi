@@ -4,8 +4,6 @@ AI / ML engineer. I build LLM systems that have to hold up in production — gua
 
 Every project here ships with tests, an eval gate that runs in CI, and honest numbers (sample sizes included, failures written down).
 
-**[→ Explore my interactive portfolio](https://shilpa-angadi.github.io)** — the projects, a live eval gate, and ML demos you can run in the browser.
-
 ### Featured
 
 **[agent-ops-platform](https://github.com/shilpa-angadi/agent-ops-platform)** — a policy-governed LangGraph agent.
