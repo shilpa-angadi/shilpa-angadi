@@ -15,9 +15,14 @@ Every project here ships with tests, an eval gate that runs in CI, and honest nu
 
 Runs locally in mock mode with no API keys: `make demo`.
 
-### Building next
+### Also in the portfolio
 
-A RAG evaluation lab, an LLM cost/latency proxy, a forecasting explainer, and a full-stack AI chat app. Each one is released here as it passes its own eval and CI gates — linked from this page as it ships.
+Four more projects, each already built and passing its own eval + CI gate, going public one at a time — links appear here as each is released:
+
+- **rag-eval-lab** — hybrid-search RAG with a reranker and cited answers, measured on a held-out question set (n=20). The honest finding: the reranker's lexical features **hurt** on a paraphrased corpus (MRR 0.76 vs 0.91 for dense vectors), written down rather than hidden.
+- **llm-cost-proxy** — an OpenAI-compatible proxy with a semantic cache. The headline is a measured **0 false-hit rate** at the shipped threshold, because static embeddings cannot separate "turn on" from "turn off".
+- **m5-forecast-explainer** — demand forecasting, seasonal-naive baseline first, then gradient boosting (**MASE 0.838 vs 1.29**). Plain-language notes are withheld when they fail a faithfulness check against the model.
+- **fullstack-ai-chat** — Next.js + FastAPI streaming chat with sign-in, Postgres history, provider routing and rate limits. Measured **TTFT p50 4.4 ms** (local, echo provider).
 
 ### Stack
 
